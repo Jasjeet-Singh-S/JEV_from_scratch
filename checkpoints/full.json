@@ -1,0 +1,21 @@
+{
+ "seed": 0,
+ "num_layers": 20,
+ "lora_last_k": 12,
+ "max_state_tokens": 512,
+ "max_choice_tokens": 64,
+ "batch_size": 4,
+ "grad_accum": 16,
+ "lr_lora": 0.0001,
+ "lr_head": 0.001,
+ "weight_decay": 0.01,
+ "warmup_ratio": 0.05,
+ "grad_clip": 1.0,
+ "epochs": 1,
+ "max_eval": 5000,
+ "log_every": 10,
+ "save_every": 100,
+ "stop_after": null,
+ "max_train": null,
+ "preset": "full"
+}

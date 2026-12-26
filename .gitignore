@@ -1,0 +1,7 @@
+# hunkwise
+.vscode/hunkwise/
+bev-decision/
+checkpoints/*.pt
+.claude/
+.vscode/
+__pycache__/
